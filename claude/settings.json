@@ -1,0 +1,21 @@
+{
+  "syncClaudeAiSkills": false,
+  "model": "sonnet",
+  "disableClaudeAiConnectors": true,
+  "extraKnownMarketplaces": {
+    "ponytail": {
+      "source": {
+        "source": "github",
+        "repo": "DietrichGebert/ponytail"
+      }
+    }
+  },
+  "autoMemoryEnabled": false,
+  "theme": "dark",
+  "autoCompactEnabled": false,
+  "switchModelsOnFlag": true,
+  "agentPushNotifEnabled": true,
+  "enabledPlugins": {
+    "ponytail@ponytail": true
+  }
+}
